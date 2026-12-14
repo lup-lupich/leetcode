@@ -2,7 +2,7 @@
  * LeetCode #1784: Check if Binary String Has at Most One Segment of Ones
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-14T20:15:26.642Z
+ * Date: 2026-12-14T20:15:39.024Z
  */
 
 bool checkOnesSegment(char* s) {
