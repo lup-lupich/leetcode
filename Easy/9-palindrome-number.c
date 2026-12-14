@@ -2,11 +2,11 @@
  * LeetCode #9: Palindrome Number
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-14T20:07:57.824Z
+ * Date: 2026-12-14T20:08:58.105Z
  */
 
 bool isPalindrome(int x) {
-    int reverse = 0;
+    long long reverse = 0;
     int temp_x = x;
     int curr;
 
