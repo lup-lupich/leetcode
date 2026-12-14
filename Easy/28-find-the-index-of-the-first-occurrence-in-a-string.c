@@ -2,7 +2,7 @@
  * LeetCode #28: Find the Index of the First Occurrence in a String
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-14T23:57:13.853Z
+ * Date: 2026-12-14T23:57:24.371Z
  */
 
 int strStr(char* haystack, char* needle) {
