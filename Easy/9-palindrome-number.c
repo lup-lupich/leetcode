@@ -2,7 +2,7 @@
  * LeetCode #9: Palindrome Number
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-14T20:01:00.294Z
+ * Date: 2026-12-14T20:01:17.659Z
  */
 
 bool isPalindrome(int x) {
