@@ -2,14 +2,18 @@
  * LeetCode #28: Find the Index of the First Occurrence in a String
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-15T00:15:49.554Z
+ * Date: 2026-12-15T00:31:33.462Z
  */
 
-int hammingWeight(int n) {
-    int counter = 0;
-    while (n > 0){
-        if ((n % 2) == 1) counter += 1;
-        n /= 2;
+void reverseString(char* s, int sSize) {
+    char* l = s;
+    char* r = s + sSize - 1;
+
+    while (l < r){
+        char temp = *l;
+        *l = *r;
+        *r = temp;
+        l++;
+        r--;
     }
-    return counter;
 }
