@@ -2,7 +2,7 @@
  * LeetCode #8: String to Integer (atoi)
  * Difficulty: Medium
  * Language: C
- * Date: 2026-12-17T18:46:52.227Z
+ * Date: 2026-12-17T18:51:01.853Z
  */
 
 int myAtoi(char* s) {
@@ -36,8 +36,8 @@ int myAtoi(char* s) {
             default: return res * sign;
         }
 
-        if (res <= pow(2, 31) && sign == -1) return pow(2, 31) * sign;
-        else if (res >= pow(2, 31) && sign == 1) return pow(2, 31) * sign;
+        if (res >= pow(2, 31) && sign == -1) return pow(2, 31) * sign;
+        else if (res >= (pow(2, 31) - 1) && sign == 1) return pow(2, 31) * sign;
 
         i++;
     }
