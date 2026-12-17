@@ -2,7 +2,7 @@
  * LeetCode #171: Excel Sheet Column Number
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-17T16:54:47.453Z
+ * Date: 2026-12-17T16:54:55.253Z
  */
 
 int titleToNumber(char* columnTitle) {
