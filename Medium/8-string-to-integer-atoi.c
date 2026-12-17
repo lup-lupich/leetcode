@@ -2,7 +2,7 @@
  * LeetCode #8: String to Integer (atoi)
  * Difficulty: Medium
  * Language: C
- * Date: 2026-12-17T18:51:01.853Z
+ * Date: 2026-12-17T18:52:10.390Z
  */
 
 int myAtoi(char* s) {
@@ -20,7 +20,11 @@ int myAtoi(char* s) {
             flag = 1;
             i++;
             continue;
-        } else flag = 1;
+        } else if (flag == 0 && s[i] == '+'){
+            sign = 1;
+            flag = 1;
+            i++;
+        }else flag = 1;
 
         switch(s[i]){
             case '0': res = res * 10; break;
