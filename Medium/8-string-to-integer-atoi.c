@@ -2,11 +2,11 @@
  * LeetCode #8: String to Integer (atoi)
  * Difficulty: Medium
  * Language: C
- * Date: 2026-12-17T18:41:10.409Z
+ * Date: 2026-12-17T18:46:52.227Z
  */
 
 int myAtoi(char* s) {
-    int res = 0;
+    long long res = 0;
     int i = 0;
     int flag = 0;
     int sign = 1;
@@ -35,6 +35,9 @@ int myAtoi(char* s) {
             case '9': res = res * 10 + 9; break;
             default: return res * sign;
         }
+
+        if (res <= pow(2, 31) && sign == -1) return pow(2, 31) * sign;
+        else if (res >= pow(2, 31) && sign == 1) return pow(2, 31) * sign;
 
         i++;
     }
