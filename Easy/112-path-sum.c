@@ -2,7 +2,7 @@
  * LeetCode #112: Path Sum
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-17T17:19:34.478Z
+ * Date: 2026-12-17T17:19:45.920Z
  */
 
 /**
