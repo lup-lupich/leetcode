@@ -2,7 +2,7 @@
  * LeetCode #101: Symmetric Tree
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-24T18:01:46.546Z
+ * Date: 2026-12-24T18:48:14.364Z
  */
 
 /**
