@@ -2,7 +2,7 @@
  * LeetCode #91: Decode Ways
  * Difficulty: Medium
  * Language: C
- * Date: 2026-12-24T19:16:37.901Z
+ * Date: 2026-12-24T19:16:47.276Z
  */
 
     for (int i = 1; i < pricesSize; i++) {
