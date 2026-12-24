@@ -2,7 +2,7 @@
  * LeetCode #101: Symmetric Tree
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-24T17:56:19.505Z
+ * Date: 2026-12-24T17:56:34.867Z
  */
 
 /**
@@ -13,7 +13,7 @@
  *     struct TreeNode *right;
  * };
  */
-isMirror(struct TreeNode* left, struct TreeNode* left){
+isMirror(struct TreeNode* left, struct TreeNode* right){
     if (left == NULL && right == NULL) return true;
     if (left == NULL || right == NULL) return false;
 
