@@ -2,7 +2,7 @@
  * LeetCode #101: Symmetric Tree
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-24T17:59:35.171Z
+ * Date: 2026-12-24T18:01:46.546Z
  */
 
 /**
@@ -19,7 +19,7 @@ bool isMirror(struct TreeNode* left, struct TreeNode* right){
 
     if (left->val != right->val) return false;
 
-    return isMirror(left->left, left->right) && isMirror(right->left, right->right); 
+    return isMirror(left->left, right->right) && isMirror(left->right, right->left); 
 }
 
 bool isSymmetric(struct TreeNode* root) {
