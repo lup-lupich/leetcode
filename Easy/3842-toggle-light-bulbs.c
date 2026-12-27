@@ -2,7 +2,7 @@
  * LeetCode #3842: Toggle Light Bulbs
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-27T23:44:10.671Z
+ * Date: 2026-12-27T23:44:20.580Z
  */
 
 /**
