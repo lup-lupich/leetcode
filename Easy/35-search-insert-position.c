@@ -2,20 +2,15 @@
  * LeetCode #35: Search Insert Position
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-27T22:59:13.920Z
+ * Date: 2026-12-27T23:12:21.989Z
  */
 
-int searchInsert(int* nums, int numsSize, int target) {
-    int left = 0;
-    int right = numsSize - 1;
+int singleNumber(int* nums, int numsSize) {
+    int result = 0;
 
-    while (left <= right){
-        int mid = left + (right - left) / 2;
-
-        if (nums[mid] == target) return mid;
-        else if (nums[mid] > target) right = mid - 1;
-        else left = mid + 1; 
+    for (int i = 0; i < numsSize; i++){
+        result ^= nums[i];
     }
 
-    return left;
+    return result;
 }
