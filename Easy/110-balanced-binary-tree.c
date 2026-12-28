@@ -2,7 +2,7 @@
  * LeetCode #110: Balanced Binary Tree
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-28T00:19:37.374Z
+ * Date: 2026-12-28T00:21:59.459Z
  */
 
 /**
@@ -28,5 +28,8 @@ bool isBalanced(struct TreeNode* root) {
     int l = find_depth(root->left);
     int r = find_depth(root->right);
 
-    return abs(l - r) <= 1;
+    if (abs(l - r) > 1) return false;
+
+    return isBalanced(root->left) &&
+           isBalanced(root->right);
 }
