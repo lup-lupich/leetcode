@@ -2,7 +2,7 @@
  * LeetCode #110: Balanced Binary Tree
  * Difficulty: Easy
  * Language: C
- * Date: 2026-12-28T00:19:07.961Z
+ * Date: 2026-12-28T00:19:37.374Z
  */
 
 /**
